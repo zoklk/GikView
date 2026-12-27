@@ -1,11 +1,8 @@
 name: Backend CD
 
+# 2026-12-27 서비스 종료: AWS 자원 삭제로 자동 배포 트리거 제거 (docs/as-built/README.md)
 on:
-  workflow_run:
-    workflows: ["Backend CI"]
-    types: [completed]
-    branches: [dev, main]
-  workflow_dispatch:        # 수동 트리거 (Actions 탭 Run workflow). 실행한 브랜치로 환경 결정.
+  workflow_dispatch:
 
 env:
   AWS_REGION: ap-northeast-2
