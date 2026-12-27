@@ -1,5 +1,9 @@
 # gikview
 
+> **서비스 종료 (2026-12-27)**
+> 센서 장비는 GIST 하우스로 인계했고, 온프레 K3s 클러스터와 AWS·Cloudflare 자원은 정리했다.
+> 이 저장소는 기록용이다. 종료 시점의 실제 구성은 [docs/as-built/](docs/as-built/README.md), 재실 데이터 백업은 Releases 참조.
+
 학내 공간 실시간 점유 가시화 IoT 시스템. ESP8266 mmWave 센서 → 온프레 K3s 수집/관측 → AWS 서버리스 웹으로 사용자에게 방 상태를 실시간 전달한다.
 
 ## 아키텍처
